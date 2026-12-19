@@ -15,14 +15,14 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2026-12-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20261228T053000
 DTEND;TZID=America/Lima:20261228T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2026-12-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20261228T070000
 DTEND;TZID=America/Lima:20261228T074500
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2026-12-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20261228T090000
 DTEND;TZID=America/Lima:20261228T134500
@@ -55,26 +55,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2026-12-28@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2026-12-28@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20261228T150000
 DTEND;TZID=America/Lima:20261228T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2026-12-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20261228T174500
 DTEND;TZID=America/Lima:20261228T184500
@@ -89,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2026-12-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20261228T190000
 DTEND;TZID=America/Lima:20261228T190500
@@ -105,14 +105,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2026-12-29@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20261229T053000
 DTEND;TZID=America/Lima:20261229T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2026-12-29@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20261229T090000
 DTEND;TZID=America/Lima:20261229T134500
@@ -130,23 +130,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2026-12-29@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2026-12-29@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20261229T150000
 DTEND;TZID=America/Lima:20261229T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2026-12-29@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20261229T180000
 DTEND;TZID=America/Lima:20261229T191500
@@ -160,8 +162,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2026-12-29@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20261229T193000
+DTEND;TZID=America/Lima:20261229T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2026-12-30@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20261230T070000
 DTEND;TZID=America/Lima:20261230T090000
@@ -176,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2026-12-30@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20261230T090000
 DTEND;TZID=America/Lima:20261230T134500
@@ -185,26 +202,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2026-12-30@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2026-12-30@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20261230T150000
 DTEND;TZID=America/Lima:20261230T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2026-12-30@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20261230T180000
 DTEND;TZID=America/Lima:20261230T190000
@@ -219,14 +235,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2026-12-31@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20261231T053000
 DTEND;TZID=America/Lima:20261231T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -235,7 +251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2026-12-31@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20261231T090000
 DTEND;TZID=America/Lima:20261231T134500
@@ -245,26 +261,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2026-12-31@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2026-12-31@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20261231T150000
 DTEND;TZID=America/Lima:20261231T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2026-12-31@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20261231T174500
 DTEND;TZID=America/Lima:20261231T184500
@@ -279,7 +294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2026-12-31@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20261231T190000
 DTEND;TZID=America/Lima:20261231T190500
@@ -295,25 +310,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-01-01@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-01-01@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270101T053000
-DTEND;TZID=America/Lima:20270101T080000
+DTEND;TZID=America/Lima:20270101T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-01-01@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270101T090000
 DTEND;TZID=America/Lima:20270101T134500
@@ -323,11 +337,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-01-01@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-01-01@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270101T150000
 DTEND;TZID=America/Lima:20270101T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-01-01@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270101T180000
+DTEND;TZID=America/Lima:20270101T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-01-01@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270101T194500
+DTEND;TZID=America/Lima:20270101T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -338,23 +385,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-01-01@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270101T180000
-DTEND;TZID=America/Lima:20270101T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-01-02@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270102T070000
 DTEND;TZID=America/Lima:20270102T080000
@@ -368,7 +400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-01-02@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270102T090000
 DTEND;TZID=America/Lima:20270102T134500
@@ -378,7 +410,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-01-02@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270102T150000
 DTEND;TZID=America/Lima:20270102T160000
@@ -392,26 +424,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-01-02@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270102T163000
-DTEND;TZID=America/Lima:20270102T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-01-03@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270103T064500
 DTEND;TZID=America/Lima:20270103T084500
@@ -426,14 +440,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-01-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270104T053000
 DTEND;TZID=America/Lima:20270104T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -442,7 +456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-01-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270104T070000
 DTEND;TZID=America/Lima:20270104T074500
@@ -457,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-01-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270104T090000
 DTEND;TZID=America/Lima:20270104T134500
@@ -466,26 +480,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-01-04@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-01-04@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270104T150000
 DTEND;TZID=America/Lima:20270104T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-01-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270104T174500
 DTEND;TZID=America/Lima:20270104T184500
@@ -500,7 +514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-01-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270104T190000
 DTEND;TZID=America/Lima:20270104T190500
@@ -516,14 +530,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-01-05@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270105T053000
 DTEND;TZID=America/Lima:20270105T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -532,7 +546,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-01-05@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270105T090000
 DTEND;TZID=America/Lima:20270105T134500
@@ -541,23 +555,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-01-05@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-01-05@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270105T150000
 DTEND;TZID=America/Lima:20270105T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-01-05@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270105T180000
 DTEND;TZID=America/Lima:20270105T191500
@@ -571,8 +587,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-01-05@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270105T193000
+DTEND;TZID=America/Lima:20270105T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-01-06@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270106T070000
 DTEND;TZID=America/Lima:20270106T090000
@@ -587,7 +618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-01-06@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270106T090000
 DTEND;TZID=America/Lima:20270106T134500
@@ -596,26 +627,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-01-06@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-01-06@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270106T150000
 DTEND;TZID=America/Lima:20270106T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-01-06@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270106T180000
 DTEND;TZID=America/Lima:20270106T190000
@@ -630,14 +660,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-01-07@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270107T053000
 DTEND;TZID=America/Lima:20270107T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -646,7 +676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-01-07@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270107T090000
 DTEND;TZID=America/Lima:20270107T134500
@@ -656,26 +686,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-01-07@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-01-07@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270107T150000
 DTEND;TZID=America/Lima:20270107T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-01-07@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270107T174500
 DTEND;TZID=America/Lima:20270107T184500
@@ -690,7 +719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-01-07@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270107T190000
 DTEND;TZID=America/Lima:20270107T190500
@@ -706,25 +735,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-01-08@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-01-08@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270108T053000
-DTEND;TZID=America/Lima:20270108T080000
+DTEND;TZID=America/Lima:20270108T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-01-08@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270108T090000
 DTEND;TZID=America/Lima:20270108T134500
@@ -734,11 +762,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-01-08@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-01-08@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270108T150000
 DTEND;TZID=America/Lima:20270108T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-01-08@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270108T180000
+DTEND;TZID=America/Lima:20270108T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-01-08@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270108T194500
+DTEND;TZID=America/Lima:20270108T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -749,23 +810,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-01-08@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270108T180000
-DTEND;TZID=America/Lima:20270108T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-01-09@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270109T070000
 DTEND;TZID=America/Lima:20270109T080000
@@ -779,7 +825,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-01-09@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270109T090000
 DTEND;TZID=America/Lima:20270109T134500
@@ -789,7 +835,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-01-09@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270109T150000
 DTEND;TZID=America/Lima:20270109T160000
@@ -803,26 +849,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-01-09@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270109T163000
-DTEND;TZID=America/Lima:20270109T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-01-10@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270110T064500
 DTEND;TZID=America/Lima:20270110T084500
@@ -837,14 +865,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-01-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270111T053000
 DTEND;TZID=America/Lima:20270111T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -853,7 +881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-01-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270111T070000
 DTEND;TZID=America/Lima:20270111T074500
@@ -868,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-01-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270111T090000
 DTEND;TZID=America/Lima:20270111T134500
@@ -877,26 +905,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-01-11@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-01-11@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270111T150000
 DTEND;TZID=America/Lima:20270111T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-01-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270111T174500
 DTEND;TZID=America/Lima:20270111T184500
@@ -911,7 +939,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-01-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270111T190000
 DTEND;TZID=America/Lima:20270111T190500
@@ -927,14 +955,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-01-12@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270112T053000
 DTEND;TZID=America/Lima:20270112T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -943,7 +971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-01-12@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270112T090000
 DTEND;TZID=America/Lima:20270112T134500
@@ -952,23 +980,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-01-12@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-01-12@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270112T150000
 DTEND;TZID=America/Lima:20270112T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-01-12@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270112T180000
 DTEND;TZID=America/Lima:20270112T191500
@@ -982,8 +1012,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-01-12@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270112T193000
+DTEND;TZID=America/Lima:20270112T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-01-13@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270113T070000
 DTEND;TZID=America/Lima:20270113T090000
@@ -998,7 +1043,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-01-13@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270113T090000
 DTEND;TZID=America/Lima:20270113T134500
@@ -1007,26 +1052,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-01-13@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-01-13@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270113T150000
 DTEND;TZID=America/Lima:20270113T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-01-13@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270113T180000
 DTEND;TZID=America/Lima:20270113T190000
@@ -1041,14 +1085,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-01-14@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270114T053000
 DTEND;TZID=America/Lima:20270114T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -1057,7 +1101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-01-14@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270114T090000
 DTEND;TZID=America/Lima:20270114T134500
@@ -1067,26 +1111,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-01-14@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-01-14@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270114T150000
 DTEND;TZID=America/Lima:20270114T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-01-14@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270114T174500
 DTEND;TZID=America/Lima:20270114T184500
@@ -1101,7 +1144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-01-14@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270114T190000
 DTEND;TZID=America/Lima:20270114T190500
@@ -1117,25 +1160,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-01-15@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-01-15@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270115T053000
-DTEND;TZID=America/Lima:20270115T080000
+DTEND;TZID=America/Lima:20270115T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-01-15@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270115T090000
 DTEND;TZID=America/Lima:20270115T134500
@@ -1145,11 +1187,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-01-15@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-01-15@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270115T150000
 DTEND;TZID=America/Lima:20270115T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-01-15@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270115T180000
+DTEND;TZID=America/Lima:20270115T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-01-15@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270115T194500
+DTEND;TZID=America/Lima:20270115T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -1160,23 +1235,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-01-15@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270115T180000
-DTEND;TZID=America/Lima:20270115T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-01-16@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270116T070000
 DTEND;TZID=America/Lima:20270116T080000
@@ -1190,7 +1250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-01-16@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270116T090000
 DTEND;TZID=America/Lima:20270116T134500
@@ -1200,7 +1260,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-01-16@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270116T150000
 DTEND;TZID=America/Lima:20270116T160000
@@ -1214,26 +1274,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-01-16@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270116T163000
-DTEND;TZID=America/Lima:20270116T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-01-17@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270117T064500
 DTEND;TZID=America/Lima:20270117T084500
@@ -1248,14 +1290,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-01-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270118T053000
 DTEND;TZID=America/Lima:20270118T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -1264,7 +1306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-01-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270118T070000
 DTEND;TZID=America/Lima:20270118T074500
@@ -1279,7 +1321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-01-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270118T090000
 DTEND;TZID=America/Lima:20270118T134500
@@ -1288,26 +1330,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-01-18@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-01-18@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270118T150000
 DTEND;TZID=America/Lima:20270118T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-01-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270118T174500
 DTEND;TZID=America/Lima:20270118T184500
@@ -1322,7 +1364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-01-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270118T190000
 DTEND;TZID=America/Lima:20270118T190500
@@ -1338,14 +1380,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-01-19@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270119T053000
 DTEND;TZID=America/Lima:20270119T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -1354,7 +1396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-01-19@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270119T090000
 DTEND;TZID=America/Lima:20270119T134500
@@ -1363,23 +1405,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-01-19@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-01-19@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270119T150000
 DTEND;TZID=America/Lima:20270119T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-01-19@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270119T180000
 DTEND;TZID=America/Lima:20270119T191500
@@ -1393,8 +1437,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-01-19@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270119T193000
+DTEND;TZID=America/Lima:20270119T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-01-20@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270120T070000
 DTEND;TZID=America/Lima:20270120T090000
@@ -1409,7 +1468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-01-20@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270120T090000
 DTEND;TZID=America/Lima:20270120T134500
@@ -1418,26 +1477,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-01-20@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-01-20@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270120T150000
 DTEND;TZID=America/Lima:20270120T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-01-20@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270120T180000
 DTEND;TZID=America/Lima:20270120T190000
@@ -1452,14 +1510,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-01-21@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270121T053000
 DTEND;TZID=America/Lima:20270121T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -1468,7 +1526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-01-21@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270121T090000
 DTEND;TZID=America/Lima:20270121T134500
@@ -1478,26 +1536,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-01-21@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-01-21@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270121T150000
 DTEND;TZID=America/Lima:20270121T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-01-21@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270121T174500
 DTEND;TZID=America/Lima:20270121T184500
@@ -1512,7 +1569,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-01-21@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270121T190000
 DTEND;TZID=America/Lima:20270121T190500
@@ -1528,25 +1585,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-01-22@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-01-22@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270122T053000
-DTEND;TZID=America/Lima:20270122T080000
+DTEND;TZID=America/Lima:20270122T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-01-22@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270122T090000
 DTEND;TZID=America/Lima:20270122T134500
@@ -1556,11 +1612,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-01-22@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-01-22@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270122T150000
 DTEND;TZID=America/Lima:20270122T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-01-22@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270122T180000
+DTEND;TZID=America/Lima:20270122T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-01-22@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270122T194500
+DTEND;TZID=America/Lima:20270122T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -1571,23 +1660,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-01-22@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270122T180000
-DTEND;TZID=America/Lima:20270122T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-01-23@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270123T070000
 DTEND;TZID=America/Lima:20270123T080000
@@ -1601,7 +1675,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-01-23@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270123T090000
 DTEND;TZID=America/Lima:20270123T134500
@@ -1611,7 +1685,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-01-23@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270123T150000
 DTEND;TZID=America/Lima:20270123T160000
@@ -1625,26 +1699,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-01-23@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270123T163000
-DTEND;TZID=America/Lima:20270123T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-01-24@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270124T064500
 DTEND;TZID=America/Lima:20270124T084500
@@ -1659,14 +1715,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-01-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270125T053000
 DTEND;TZID=America/Lima:20270125T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -1675,7 +1731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-01-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270125T070000
 DTEND;TZID=America/Lima:20270125T074500
@@ -1690,7 +1746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-01-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270125T090000
 DTEND;TZID=America/Lima:20270125T134500
@@ -1699,26 +1755,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-01-25@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-01-25@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270125T150000
 DTEND;TZID=America/Lima:20270125T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-01-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270125T174500
 DTEND;TZID=America/Lima:20270125T184500
@@ -1733,7 +1789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-01-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270125T190000
 DTEND;TZID=America/Lima:20270125T190500
@@ -1749,14 +1805,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-01-26@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270126T053000
 DTEND;TZID=America/Lima:20270126T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -1765,7 +1821,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-01-26@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270126T090000
 DTEND;TZID=America/Lima:20270126T134500
@@ -1774,23 +1830,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-01-26@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-01-26@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270126T150000
 DTEND;TZID=America/Lima:20270126T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-01-26@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270126T180000
 DTEND;TZID=America/Lima:20270126T191500
@@ -1804,8 +1862,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-01-26@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270126T193000
+DTEND;TZID=America/Lima:20270126T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-01-27@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270127T070000
 DTEND;TZID=America/Lima:20270127T090000
@@ -1820,7 +1893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-01-27@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270127T090000
 DTEND;TZID=America/Lima:20270127T134500
@@ -1829,26 +1902,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-01-27@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-01-27@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270127T150000
 DTEND;TZID=America/Lima:20270127T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-01-27@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270127T180000
 DTEND;TZID=America/Lima:20270127T190000
@@ -1863,14 +1935,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-01-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270128T053000
 DTEND;TZID=America/Lima:20270128T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -1879,7 +1951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-01-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270128T090000
 DTEND;TZID=America/Lima:20270128T134500
@@ -1889,26 +1961,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-01-28@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-01-28@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270128T150000
 DTEND;TZID=America/Lima:20270128T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-01-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270128T174500
 DTEND;TZID=America/Lima:20270128T184500
@@ -1923,7 +1994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-01-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270128T190000
 DTEND;TZID=America/Lima:20270128T190500
@@ -1939,25 +2010,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-01-29@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-01-29@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270129T053000
-DTEND;TZID=America/Lima:20270129T080000
+DTEND;TZID=America/Lima:20270129T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-01-29@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270129T090000
 DTEND;TZID=America/Lima:20270129T134500
@@ -1967,11 +2037,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-01-29@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-01-29@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270129T150000
 DTEND;TZID=America/Lima:20270129T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-01-29@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270129T180000
+DTEND;TZID=America/Lima:20270129T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-01-29@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270129T194500
+DTEND;TZID=America/Lima:20270129T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -1982,23 +2085,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-01-29@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270129T180000
-DTEND;TZID=America/Lima:20270129T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-01-30@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270130T070000
 DTEND;TZID=America/Lima:20270130T080000
@@ -2012,7 +2100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-01-30@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270130T090000
 DTEND;TZID=America/Lima:20270130T134500
@@ -2022,7 +2110,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-01-30@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270130T150000
 DTEND;TZID=America/Lima:20270130T160000
@@ -2036,26 +2124,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-01-30@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270130T163000
-DTEND;TZID=America/Lima:20270130T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-01-31@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270131T064500
 DTEND;TZID=America/Lima:20270131T084500
@@ -2070,14 +2140,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-02-01@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270201T053000
 DTEND;TZID=America/Lima:20270201T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -2086,7 +2156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-02-01@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270201T070000
 DTEND;TZID=America/Lima:20270201T074500
@@ -2101,7 +2171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-02-01@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270201T090000
 DTEND;TZID=America/Lima:20270201T134500
@@ -2110,26 +2180,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-02-01@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-02-01@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270201T150000
 DTEND;TZID=America/Lima:20270201T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-02-01@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270201T174500
 DTEND;TZID=America/Lima:20270201T184500
@@ -2144,7 +2214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-02-01@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270201T190000
 DTEND;TZID=America/Lima:20270201T190500
@@ -2160,14 +2230,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-02-02@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270202T053000
 DTEND;TZID=America/Lima:20270202T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -2176,7 +2246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-02-02@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270202T090000
 DTEND;TZID=America/Lima:20270202T134500
@@ -2185,23 +2255,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-02-02@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-02-02@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270202T150000
 DTEND;TZID=America/Lima:20270202T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-02-02@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270202T180000
 DTEND;TZID=America/Lima:20270202T191500
@@ -2215,8 +2287,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-02-02@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270202T193000
+DTEND;TZID=America/Lima:20270202T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-02-03@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270203T070000
 DTEND;TZID=America/Lima:20270203T090000
@@ -2231,7 +2318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-02-03@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270203T090000
 DTEND;TZID=America/Lima:20270203T134500
@@ -2240,26 +2327,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-02-03@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-02-03@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270203T150000
 DTEND;TZID=America/Lima:20270203T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-02-03@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270203T180000
 DTEND;TZID=America/Lima:20270203T190000
@@ -2274,14 +2360,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-02-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270204T053000
 DTEND;TZID=America/Lima:20270204T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -2290,7 +2376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-02-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270204T090000
 DTEND;TZID=America/Lima:20270204T134500
@@ -2300,26 +2386,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-02-04@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-02-04@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270204T150000
 DTEND;TZID=America/Lima:20270204T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-02-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270204T174500
 DTEND;TZID=America/Lima:20270204T184500
@@ -2334,7 +2419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-02-04@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270204T190000
 DTEND;TZID=America/Lima:20270204T190500
@@ -2350,25 +2435,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-02-05@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-02-05@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270205T053000
-DTEND;TZID=America/Lima:20270205T080000
+DTEND;TZID=America/Lima:20270205T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-02-05@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270205T090000
 DTEND;TZID=America/Lima:20270205T134500
@@ -2378,11 +2462,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-02-05@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-02-05@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270205T150000
 DTEND;TZID=America/Lima:20270205T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-02-05@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270205T180000
+DTEND;TZID=America/Lima:20270205T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-02-05@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270205T194500
+DTEND;TZID=America/Lima:20270205T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -2393,23 +2510,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-02-05@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270205T180000
-DTEND;TZID=America/Lima:20270205T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-02-06@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270206T070000
 DTEND;TZID=America/Lima:20270206T080000
@@ -2423,7 +2525,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-02-06@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270206T090000
 DTEND;TZID=America/Lima:20270206T134500
@@ -2433,7 +2535,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-02-06@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270206T150000
 DTEND;TZID=America/Lima:20270206T160000
@@ -2447,26 +2549,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-02-06@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270206T163000
-DTEND;TZID=America/Lima:20270206T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-02-07@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270207T064500
 DTEND;TZID=America/Lima:20270207T084500
@@ -2481,14 +2565,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-02-08@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270208T053000
 DTEND;TZID=America/Lima:20270208T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -2497,7 +2581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-02-08@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270208T070000
 DTEND;TZID=America/Lima:20270208T074500
@@ -2512,7 +2596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-02-08@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270208T090000
 DTEND;TZID=America/Lima:20270208T134500
@@ -2521,26 +2605,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-02-08@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-02-08@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270208T150000
 DTEND;TZID=America/Lima:20270208T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-02-08@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270208T174500
 DTEND;TZID=America/Lima:20270208T184500
@@ -2555,7 +2639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-02-08@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270208T190000
 DTEND;TZID=America/Lima:20270208T190500
@@ -2571,14 +2655,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-02-09@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270209T053000
 DTEND;TZID=America/Lima:20270209T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -2587,7 +2671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-02-09@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270209T090000
 DTEND;TZID=America/Lima:20270209T134500
@@ -2596,23 +2680,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-02-09@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-02-09@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270209T150000
 DTEND;TZID=America/Lima:20270209T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-02-09@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270209T180000
 DTEND;TZID=America/Lima:20270209T191500
@@ -2626,8 +2712,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-02-09@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270209T193000
+DTEND;TZID=America/Lima:20270209T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-02-10@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270210T070000
 DTEND;TZID=America/Lima:20270210T090000
@@ -2642,7 +2743,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-02-10@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270210T090000
 DTEND;TZID=America/Lima:20270210T134500
@@ -2651,26 +2752,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-02-10@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-02-10@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270210T150000
 DTEND;TZID=America/Lima:20270210T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-02-10@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270210T180000
 DTEND;TZID=America/Lima:20270210T190000
@@ -2685,14 +2785,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-02-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270211T053000
 DTEND;TZID=America/Lima:20270211T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -2701,7 +2801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-02-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270211T090000
 DTEND;TZID=America/Lima:20270211T134500
@@ -2711,26 +2811,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-02-11@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-02-11@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270211T150000
 DTEND;TZID=America/Lima:20270211T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-02-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270211T174500
 DTEND;TZID=America/Lima:20270211T184500
@@ -2745,7 +2844,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-02-11@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270211T190000
 DTEND;TZID=America/Lima:20270211T190500
@@ -2761,25 +2860,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-02-12@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-02-12@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270212T053000
-DTEND;TZID=America/Lima:20270212T080000
+DTEND;TZID=America/Lima:20270212T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-02-12@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270212T090000
 DTEND;TZID=America/Lima:20270212T134500
@@ -2789,11 +2887,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-02-12@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-02-12@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270212T150000
 DTEND;TZID=America/Lima:20270212T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-02-12@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270212T180000
+DTEND;TZID=America/Lima:20270212T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-02-12@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270212T194500
+DTEND;TZID=America/Lima:20270212T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -2804,23 +2935,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-02-12@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270212T180000
-DTEND;TZID=America/Lima:20270212T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-02-13@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270213T070000
 DTEND;TZID=America/Lima:20270213T080000
@@ -2834,7 +2950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-02-13@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270213T090000
 DTEND;TZID=America/Lima:20270213T134500
@@ -2844,7 +2960,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-02-13@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270213T150000
 DTEND;TZID=America/Lima:20270213T160000
@@ -2858,26 +2974,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-02-13@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270213T163000
-DTEND;TZID=America/Lima:20270213T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-02-14@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270214T064500
 DTEND;TZID=America/Lima:20270214T084500
@@ -2892,14 +2990,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-02-15@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270215T053000
 DTEND;TZID=America/Lima:20270215T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -2908,7 +3006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-02-15@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270215T070000
 DTEND;TZID=America/Lima:20270215T074500
@@ -2923,7 +3021,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-02-15@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270215T090000
 DTEND;TZID=America/Lima:20270215T134500
@@ -2932,26 +3030,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-02-15@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-02-15@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270215T150000
 DTEND;TZID=America/Lima:20270215T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-02-15@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270215T174500
 DTEND;TZID=America/Lima:20270215T184500
@@ -2966,7 +3064,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-02-15@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270215T190000
 DTEND;TZID=America/Lima:20270215T190500
@@ -2982,14 +3080,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-02-16@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270216T053000
 DTEND;TZID=America/Lima:20270216T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -2998,7 +3096,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-02-16@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270216T090000
 DTEND;TZID=America/Lima:20270216T134500
@@ -3007,23 +3105,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-02-16@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-02-16@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270216T150000
 DTEND;TZID=America/Lima:20270216T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-02-16@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270216T180000
 DTEND;TZID=America/Lima:20270216T191500
@@ -3037,8 +3137,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-02-16@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270216T193000
+DTEND;TZID=America/Lima:20270216T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-02-17@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270217T070000
 DTEND;TZID=America/Lima:20270217T090000
@@ -3053,7 +3168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-02-17@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270217T090000
 DTEND;TZID=America/Lima:20270217T134500
@@ -3062,26 +3177,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-02-17@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-02-17@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270217T150000
 DTEND;TZID=America/Lima:20270217T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-02-17@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270217T180000
 DTEND;TZID=America/Lima:20270217T190000
@@ -3096,14 +3210,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-02-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270218T053000
 DTEND;TZID=America/Lima:20270218T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -3112,7 +3226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-02-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270218T090000
 DTEND;TZID=America/Lima:20270218T134500
@@ -3122,26 +3236,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-02-18@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-02-18@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270218T150000
 DTEND;TZID=America/Lima:20270218T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-02-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270218T174500
 DTEND;TZID=America/Lima:20270218T184500
@@ -3156,7 +3269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-02-18@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270218T190000
 DTEND;TZID=America/Lima:20270218T190500
@@ -3172,25 +3285,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-02-19@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-02-19@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270219T053000
-DTEND;TZID=America/Lima:20270219T080000
+DTEND;TZID=America/Lima:20270219T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-02-19@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270219T090000
 DTEND;TZID=America/Lima:20270219T134500
@@ -3200,11 +3312,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-02-19@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-02-19@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270219T150000
 DTEND;TZID=America/Lima:20270219T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-02-19@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270219T180000
+DTEND;TZID=America/Lima:20270219T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-02-19@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270219T194500
+DTEND;TZID=America/Lima:20270219T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -3215,23 +3360,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-02-19@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270219T180000
-DTEND;TZID=America/Lima:20270219T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-02-20@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270220T070000
 DTEND;TZID=America/Lima:20270220T080000
@@ -3245,7 +3375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-02-20@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270220T090000
 DTEND;TZID=America/Lima:20270220T134500
@@ -3255,7 +3385,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-02-20@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270220T150000
 DTEND;TZID=America/Lima:20270220T160000
@@ -3269,26 +3399,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-02-20@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270220T163000
-DTEND;TZID=America/Lima:20270220T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-02-21@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270221T064500
 DTEND;TZID=America/Lima:20270221T084500
@@ -3303,14 +3415,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d1-2027-02-22@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270222T053000
 DTEND;TZID=America/Lima:20270222T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -3319,7 +3431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-tecnico-cercano-2027-02-22@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro técnico cercano
 DTSTART;TZID=America/Lima:20270222T070000
 DTEND;TZID=America/Lima:20270222T074500
@@ -3334,7 +3446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d1-2027-02-22@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270222T090000
 DTEND;TZID=America/Lima:20270222T134500
@@ -3343,26 +3455,26 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-a-sentadilla-2027-02-22@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna A · sentadilla
+UID:gym-d1-2027-02-22@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Pierna y potencia
 DTSTART;TZID=America/Lima:20270222T150000
 DTEND;TZID=America/Lima:20270222T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 3. Sentadilla trasera\, búlgara\, cu
- rl femoral sentado\, talones de pie y Pallof. Reserva el contraste para cu
- ando se haya integrado la carga de la mañana. Dos horas reservadas\, con 
- descansos y trabajo opcional. Si hay pichanga\, aplica la pág. 8. Las ser
- ies de las primeras dos semanas son de prueba.
+DESCRIPTION:Sentadilla o contraste francés según la fecha (los lunes de c
+ ontraste son 4 y 18 ene\, 1 y 15 feb\; el 22 feb es descarga). Reserva dos
+  horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en
+  el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay
+  pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna A · sentadilla
+DESCRIPTION:Gym · Pierna y potencia
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d1-2027-02-22@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270222T174500
 DTEND;TZID=America/Lima:20270222T184500
@@ -3377,7 +3489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d1-2027-02-22@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270222T190000
 DTEND;TZID=America/Lima:20270222T190500
@@ -3393,14 +3505,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:playa-defensa-y-coordinacion-d2-2027-02-23@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Playa · defensa y coordinación
 DTSTART;TZID=America/Lima:20270223T053000
 DTEND;TZID=America/Lima:20270223T080000
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo.
+DESCRIPTION:Técnica de defensa en la playa: 15–25 min a 4–5/10\, con p
+ ausas y sin aceleraciones máximas. Si hay dolor o rigidez nueva\, evita i
+ mpactos. Verifica el margen de viaje hasta el trabajo.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Playa · defensa y coordinación
@@ -3409,7 +3521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d2-2027-02-23@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270223T090000
 DTEND;TZID=America/Lima:20270223T134500
@@ -3418,23 +3530,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d2-2027-02-23@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d2-2027-02-23@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Empuje y tríceps
 DTSTART;TZID=America/Lima:20270223T150000
 DTEND;TZID=America/Lima:20270223T170000
-CATEGORIES:Estudio
-DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
- l siguiente bloque.
+CATEGORIES:Gimnasio
+DESCRIPTION:Press inclinado\, pase de pecho con balón medicinal\, tríceps
+  y face pull. Reserva dos horas con pausas y montaje: 6–10 min de movili
+ dad en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo
+  otra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Coursera
+DESCRIPTION:Gym · Empuje y tríceps
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:manejo-de-balon-2027-02-23@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Manejo de balón
 DTSTART;TZID=America/Lima:20270223T180000
 DTEND;TZID=America/Lima:20270223T191500
@@ -3448,8 +3562,23 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:coursera-d2-2027-02-23@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270223T193000
+DTEND;TZID=America/Lima:20270223T213000
+CATEGORIES:Estudio
+DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
+ l siguiente bloque.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Coursera
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tiro-ventana-de-cancha-2027-02-24@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · ventana de cancha
 DTSTART;TZID=America/Lima:20270224T070000
 DTEND;TZID=America/Lima:20270224T090000
@@ -3464,7 +3593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d3-2027-02-24@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270224T090000
 DTEND;TZID=America/Lima:20270224T134500
@@ -3473,26 +3602,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  sto igual al de los días laborables.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-a-potencia-2027-02-24@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso A · potencia
+UID:gym-d3-2027-02-24@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Espalda y core
 DTSTART;TZID=America/Lima:20270224T150000
 DTEND;TZID=America/Lima:20270224T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 4. Banca y pase medicinal\, dominadas
- \, remo con apoyo\, elevaciones laterales\, face pull y dead bug. Revisa l
- a fatiga del tiro. Dos horas reservadas\, con descansos y trabajo opcional
- . Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos sema
- nas son de prueba.
+DESCRIPTION:Dominadas neutras\, remo con pecho apoyado\, curl de bíceps y 
+ Pallof. Reserva dos horas con pausas y montaje: 6–10 min de movilidad en
+  casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo otra 
+ indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Torso A · potencia
+DESCRIPTION:Gym · Espalda y core
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d3-2027-02-24@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270224T180000
 DTEND;TZID=America/Lima:20270224T190000
@@ -3507,14 +3635,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:campo-saltos-y-sprints-d4-2027-02-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Campo · saltos y sprints
 DTSTART;TZID=America/Lima:20270225T053000
 DTEND;TZID=America/Lima:20270225T064500
 CATEGORIES:Deporte
-DESCRIPTION:Espacio reservado para tu propuesta de cancha. Al integrarla\, 
- cuenta despegues y esfuerzos de todo el día. No programes máximos por de
- fecto. Confirma disponibilidad por fin de año.
+DESCRIPTION:Saltos y sprints según la fecha. Abre la sesión para ver seri
+ es\, repeticiones y pausas\; cuenta cada despegue. Si hay dolor o rigidez 
+ nueva en el Aquiles\, retira los impactos.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Campo · saltos y sprints
@@ -3523,7 +3651,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d4-2027-02-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270225T090000
 DTEND;TZID=America/Lima:20270225T134500
@@ -3533,26 +3661,25 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-pierna-b-cadera-2027-02-25@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Pierna B · cadera
+UID:gym-d4-2027-02-25@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Trabajo unilateral
 DTSTART;TZID=America/Lima:20270225T150000
 DTEND;TZID=America/Lima:20270225T170000
 CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 5. Sentadilla con pausa\, peso muerto
-  rumano\, hip thrust\, zancada isométrica y talones sentado. No repitas e
- l volumen del lunes. Dos horas reservadas\, con descansos y trabajo opcion
- al. Si hay pichanga\, aplica la pág. 8. Las series de las primeras dos se
- manas son de prueba. Confirma disponibilidad por fin de año.
+DESCRIPTION:Búlgara\, press alterno y estabilidad. El 25 feb usa la versi
+ ón ligera. Reserva dos horas con pausas y montaje: 6–10 min de movilida
+ d en casa y el resto en el gym. Deja 2–3 repeticiones en reserva salvo o
+ tra indicación. Si hay pichanga\, aplica la regla de la guía.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Gym · Pierna B · cadera
+DESCRIPTION:Gym · Trabajo unilateral
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coursera-d4-2027-02-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270225T174500
 DTEND;TZID=America/Lima:20270225T184500
@@ -3567,7 +3694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:recuperacion-frio-opcional-d4-2027-02-25@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Recuperación · frío opcional
 DTSTART;TZID=America/Lima:20270225T190000
 DTEND;TZID=America/Lima:20270225T190500
@@ -3583,25 +3710,24 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:playa-defensa-y-coordinacion-d5-2027-02-26@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Playa · defensa y coordinación
+UID:campo-sprints-d5-2027-02-26@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Campo · sprints
 DTSTART;TZID=America/Lima:20270226T053000
-DTEND;TZID=America/Lima:20270226T080000
+DTEND;TZID=America/Lima:20270226T064500
 CATEGORIES:Deporte
-DESCRIPTION:Bloque horario de playa. El tiempo de actividad real se ajusta 
- a la respuesta de las piernas del día previo. Si hay dolor o rigidez nuev
- a\, evita impactos. Verifica el margen de viaje hasta el trabajo. Confirma
-  disponibilidad por fin de año.
+DESCRIPTION:Sprints de 10 m a un máximo de 7/10\, sin saltos. Un partido i
+ ntenso sustituye esta sesión\; no se repone al día siguiente. Confirma d
+ isponibilidad por fin de año.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Playa · defensa y coordinación
+DESCRIPTION:Campo · sprints
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d5-2027-02-26@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270226T090000
 DTEND;TZID=America/Lima:20270226T134500
@@ -3611,11 +3737,44 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
  ño.
 END:VEVENT
 BEGIN:VEVENT
-UID:coursera-d5-2027-02-26@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Coursera
+UID:gym-d5-2027-02-26@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Gym · Hombros y core
 DTSTART;TZID=America/Lima:20270226T150000
 DTEND;TZID=America/Lima:20270226T170000
+CATEGORIES:Gimnasio
+DESCRIPTION:Elevaciones laterales\, apertura inversa\, plancha lateral y cu
+ rl femoral opcional. Confirma disponibilidad por fin de año. Reserva dos 
+ horas con pausas y montaje: 6–10 min de movilidad en casa y el resto en 
+ el gym. Deja 2–3 repeticiones en reserva salvo otra indicación. Si hay 
+ pichanga\, aplica la regla de la guía.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gym · Hombros y core
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dribling-y-penetraciones-2027-02-26@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Dribling y penetraciones
+DTSTART;TZID=America/Lima:20270226T180000
+DTEND;TZID=America/Lima:20270226T193000
+CATEGORIES:Deporte
+DESCRIPTION:Reduce el volumen si los sprints o el gym fueron exigentes. El 
+ partido reemplaza esta sesión. Confirma disponibilidad por fin de año.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dribling y penetraciones
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coursera-d5-2027-02-26@dospies
+DTSTAMP:20261219T010440Z
+SUMMARY:Coursera
+DTSTART;TZID=America/Lima:20270226T194500
+DTEND;TZID=America/Lima:20270226T214500
 CATEGORIES:Estudio
 DESCRIPTION:Avanza una unidad del curso elegido y registra qué harás en e
  l siguiente bloque. Confirma disponibilidad por fin de año.
@@ -3626,23 +3785,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dribling-y-penetraciones-2027-02-26@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Dribling y penetraciones
-DTSTART;TZID=America/Lima:20270226T180000
-DTEND;TZID=America/Lima:20270226T193000
-CATEGORIES:Deporte
-DESCRIPTION:Reduce el volumen si la playa fue exigente. El partido reemplaz
- a esta sesión. Confirma disponibilidad por fin de año.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dribling y penetraciones
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:piscina-2027-02-27@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Piscina
 DTSTART;TZID=America/Lima:20270227T070000
 DTEND;TZID=America/Lima:20270227T080000
@@ -3656,7 +3800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:trabajo-d6-2027-02-27@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Trabajo
 DTSTART;TZID=America/Lima:20270227T090000
 DTEND;TZID=America/Lima:20270227T134500
@@ -3666,7 +3810,7 @@ DESCRIPTION:Horario de trabajo previsto. El horario del sábado se ha supue
 END:VEVENT
 BEGIN:VEVENT
 UID:tiro-sabado-2027-02-27@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Tiro · sábado
 DTSTART;TZID=America/Lima:20270227T150000
 DTEND;TZID=America/Lima:20270227T160000
@@ -3680,26 +3824,8 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gym-torso-b-espalda-y-hombros-2027-02-27@dospies
-DTSTAMP:20261219T000657Z
-SUMMARY:Gym · Torso B · espalda y hombros
-DTSTART;TZID=America/Lima:20270227T163000
-DTEND;TZID=America/Lima:20270227T183000
-CATEGORIES:Gimnasio
-DESCRIPTION:Guía de gimnasio\, pág. 6. Jalón\, press inclinado\, remo\, 
- elevación lateral\, bíceps\, tríceps y plancha lateral. Ajusta al cansa
- ncio de piscina y tiros. Dos horas reservadas\, con descansos y trabajo op
- cional. Si hay pichanga\, aplica la pág. 8. Las series de las primeras do
- s semanas son de prueba.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Gym · Torso B · espalda y hombros
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:coursera-d0-2027-02-28@dospies
-DTSTAMP:20261219T000657Z
+DTSTAMP:20261219T010440Z
 SUMMARY:Coursera
 DTSTART;TZID=America/Lima:20270228T064500
 DTEND;TZID=America/Lima:20270228T084500
